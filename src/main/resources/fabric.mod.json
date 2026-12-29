@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "auravisuals",
+  "version": "1.0.0",
+  "name": "Mango Visuals",
+  "description": "Kosmetyczne efekty i HUD. Menu pod klawiszem O.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.aura.AuraClient"] },
+  "mixins": ["auravisuals.mixins.json"],
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
